@@ -40,3 +40,19 @@
         <article>
             <img src="imagem-dados.jpg"
             alt="Ilustração do planeta Terra cercado por elementos digitais, representando a conectividade global e a tecnologia.">
+            <div>
+                <h2>A quantidade de dados no mundo é surreal</h2>
+                <p class="artigo-autor">Por:Marcelo Paludetto</p>
+                <p>Estima-se que 90% de todos os dados existentes no mundo hoje foram gerados apenas nos últimos dois
+                    ano. Vivemos em uma verdadeira explosão de informação que não para e acelerar.</p>
+            <p class="artigo-fonte">Fonte:<a
+                href="https://www.google.com/search?q=educacao+fisica+sobre+futsal+maculino&sca_esv=ef864a4ee1235847&biw=1928&bih=912&sxsrf=AKL5yDiH1DCOmb_mg5RFUe8gGugPnl-l3w%3A1795777169441&ei=kWIJa7CyGuCW5OUPysj1qAk&uact=5&oq=educacao+fisica+sobre+futsal+maculino&gs_lp=Egxnd3Mtd2l6LXNlcnAiJWVkdWNhY2FvIGZpc2ljYSBzb2JyZSBmdXRzYWwgbWFjdWxpbm8yBxAhGAoYoAEyBxAhGAoYoAFI-r4BUNuGAVj7uwFwAngBkAEAmAG8AaABiwqqAQMwLjm4AQPIAQD4AQGYAgugAv8KwgIKEAAYRxjWBBiwA8ICDhAAGOQCGNYEGLAD2AEBwgIXEC4Y3AYYuAYY2gYY2AIYyAMYsAPYAQHCAgYQABgWGB7CAgUQABjvBcICBRAhGKABwgIFECEYnwWYAwCIBgGQBg-6BgYIARABGAmSBwUyLjguMaAH_SayBwUwLjguMbgH6ArCBwcxLjEuOC4xyAdCgAgB&sclient=gws-wiz-serp&safe=active&ssui=on"
+                opção >/a>
+            </p>
+            <button>❤️ <span>0</span></button>
+            <button>👍 <span>0</span></button>
+        </div>
+    </article>
+    </article>
+        <img src="imagem-mouse.jpg"
+        alt="Ilustração de uma caixa de madeira com tampa e encaixe, representando armazenamento ou organização.">
